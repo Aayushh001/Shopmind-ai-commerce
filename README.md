@@ -1,7 +1,7 @@
 # 🛒 Online Shopping — Microservices E-Commerce Backend
 
 > Consolidated project documentation — merged from all service READMEs and the architecture design doc.
-> **Last Updated:** July 14, 2026 · **Spring Boot:** 3.2.5 · **Spring Cloud:** 2023.0.1 · **Java:** 21
+> **Last Updated:** November, 2026 · **Spring Boot:** 3.2.5 · **Spring Cloud:** 2023.0.1 · **Java:** 21
 
 A microservices-based e-commerce backend built with **Spring Boot**, **Spring Cloud Gateway**, **Eureka**,
 **Redis**, **Apache Kafka**, **MySQL**, and **MongoDB**, using a **Choreography-Based Saga Pattern** for
